@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.4.4.2-14h28-security-backport — 2026-11-13
+## 2.4.4.2-security-backport — 2026-11-13
 
 Maintained by **Zied El Ifa** (`ziedelifa@gmail.com`).
 
@@ -26,5 +26,5 @@ Maintained by **Zied El Ifa** (`ziedelifa@gmail.com`).
 
 ### Packaging
 
-- Marks the plugin locally as `2.4.4.2` / `14h28 Security Backport`.
+- Marks the plugin locally as `2.4.4.2` / `Security Backport`.
 - Public distribution contains the patch and documentation only; it does not redistribute the original Booked plugin.

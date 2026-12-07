@@ -22,7 +22,7 @@ diff --git a/booked/booked.php b/booked/booked.php
 -Description: Powerful appointment booking made simple.
 -Version: 2.4.4
 -Author: QuickCal, BoxyStudio
-+Description: Powerful appointment booking made simple. (14h28 Security Backport)
++Description: Powerful appointment booking made simple. (Security Backport)
 +Version: 2.4.4.2
 +Author: QuickCal, BoxyStudio (Security Backport: Zied El Ifa)
  Author URI: https://quickcal.co/booked-upgrade
@@ -2230,7 +2230,7 @@ diff --git a/booked/readme.txt b/booked/readme.txt
  
  == Changelog ==
 +
-+= 2.4.4.2 (14h28 Security Backport) =
++= 2.4.4.2 (Security Backport) =
 +* **FIX:** Security Update: Enforced mandatory nonce verification on all WooCommerce AJAX actions (`add_to_cart`, `load_variations`, `mark_paid`).
 +* **FIX:** Security Update: Restricted WooCommerce appointment payment, date changes, and front-end cancellations strictly to signed-in appointment owners (`$appt_owner > 0`) or authorized calendar agents.
 +* **FIX:** Security Update: Upgraded legacy 32-character iCal feed tokens to 64-character CSPRNG tokens (`random_bytes(32)`).

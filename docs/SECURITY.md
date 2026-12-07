@@ -10,7 +10,7 @@ It is not an upstream release and cannot guarantee the absence of unknown vulner
 
 | Backport | Base plugin | Status |
 |---|---|---|
-| 2.4.4.2-14h28-security-backport | Booked 2.4.4 | Supported for this patch release |
+| 2.4.4.2-security-backport | Booked 2.4.4 | Supported for this patch release |
 
 ## Reporting a vulnerability
 

@@ -6,7 +6,7 @@ This repository does **not** distribute the original Booked plugin package. It p
 
 ## Status
 
-Release: **2.4.4.2-14h28-security-backport**
+Release: **2.4.4.2-security-backport**
 
 **Security backport author / maintainer:** Zied El Ifa  
 **Contact:** ziedelifa@gmail.com
@@ -52,10 +52,10 @@ From `wp-content/plugins` (the directory that contains the `booked/` folder):
 cp -a booked booked.backup-before-security-backport
 
 patch --dry-run -p1 \
-  < /path/to/booked-2.4.4.2-14h28-security-backport.patch
+  < /path/to/booked-2.4.4.2-security-backport.patch
 
 patch -p1 \
-  < /path/to/booked-2.4.4.2-14h28-security-backport.patch
+  < /path/to/booked-2.4.4.2-security-backport.patch
 ```
 
 Then clear WordPress/server/page caches.
@@ -64,7 +64,7 @@ The plugin header should report:
 
 ```text
 Version: 2.4.4.2
-Description: ... (14h28 Security Backport)
+Description: ... (Security Backport)
 ```
 
 ## Important: Calendar Feed URLs rotate
@@ -101,7 +101,7 @@ See [`docs/TESTING.md`](docs/TESTING.md) for a reusable checklist.
 
 ## Files
 
-- `patches/booked-2.4.4.2-14h28-security-backport.patch` — patch to apply to Booked 2.4.4.
+- `patches/booked-2.4.4.2-security-backport.patch` — patch to apply to Booked 2.4.4.
 - `docs/SECURITY.md` — security scope and disclosure policy.
 - `docs/TESTING.md` — manual regression/security test matrix.
 - `docs/CHANGELOG.md` — backport changelog.

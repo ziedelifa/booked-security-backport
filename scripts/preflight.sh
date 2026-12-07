@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PATCH_FILE="${1:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/patches/booked-2.4.4.2-14h28-security-backport.patch}"
+PATCH_FILE="${1:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/patches/booked-2.4.4.2-security-backport.patch}"
 PLUGINS_DIR="${2:-$(pwd)}"
 BOOKED_MAIN="$PLUGINS_DIR/booked/booked.php"
 

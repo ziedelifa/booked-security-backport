@@ -6,7 +6,7 @@ Ce dépôt **ne redistribue pas le plugin Booked original**. Il fournit uniqueme
 
 ## Version
 
-**2.4.4.2-14h28-security-backport**
+**2.4.4.2-security-backport**
 
 **Auteur / mainteneur du backport de sécurité :** Zied El Ifa  
 **Contact :** ziedelifa@gmail.com
@@ -32,8 +32,8 @@ Depuis `wp-content/plugins` :
 
 ```bash
 cp -a booked booked.backup-before-security-backport
-patch --dry-run -p1 < /chemin/booked-2.4.4.2-14h28-security-backport.patch
-patch -p1 < /chemin/booked-2.4.4.2-14h28-security-backport.patch
+patch --dry-run -p1 < /chemin/booked-2.4.4.2-security-backport.patch
+patch -p1 < /chemin/booked-2.4.4.2-security-backport.patch
 ```
 
 Vider ensuite tous les caches.
