@@ -2242,13 +2242,6 @@ diff --git a/booked/readme.txt b/booked/readme.txt
  
  = 2.4.4 =
  * **FIX:** Security Update: Patch for sensitive data exposure vulnerability. All calendar feeds have expired. Use new calendar feeds under Settings / Calendar Feeds.
-@@ -569,6 +579,3 @@
- == Upgrade Notice ==
- 
- Lot's of bug fixes in this release, including support for WooCommerce 3.0. Be sure to update your add-ons as well!
--
--
--For more freebies visit https://babia.to
 
 diff --git a/booked/templates/settings.php b/booked/templates/settings.php
 --- a/booked/templates/settings.php
